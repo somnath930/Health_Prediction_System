@@ -1,0 +1,68 @@
+"""Static rules: disease -> (severity, specialty) and subscription plans."""
+
+# severity: "high" = hospital, "moderate" = see a physician soon, "low" = local clinic
+DISEASE_INFO = {
+    "Fungal infection": ("low", "Dermatologist"),
+    "Allergy": ("low", "General Physician"),
+    "GERD": ("moderate", "Gastroenterologist"),
+    "Chronic cholestasis": ("high", "Gastroenterologist"),
+    "Drug Reaction": ("low", "General Physician"),
+    "Peptic ulcer diseae": ("moderate", "Gastroenterologist"),
+    "AIDS": ("high", "General Physician"),
+    "Diabetes": ("high", "Endocrinologist"),
+    "Gastroenteritis": ("low", "Gastroenterologist"),
+    "Bronchial Asthma": ("moderate", "Pulmonologist"),
+    "Hypertension": ("moderate", "Cardiologist"),
+    "Migraine": ("low", "Neurologist"),
+    "Cervical spondylosis": ("moderate", "Orthopedic"),
+    "Paralysis (brain hemorrhage)": ("high", "Neurologist"),
+    "Jaundice": ("low", "Gastroenterologist"),
+    "Malaria": ("moderate", "General Physician"),
+    "Chicken pox": ("moderate", "General Physician"),
+    "Dengue": ("high", "General Physician"),
+    "Typhoid": ("high", "General Physician"),
+    "hepatitis A": ("moderate", "Gastroenterologist"),
+    "Hepatitis B": ("high", "Gastroenterologist"),
+    "Hepatitis C": ("high", "Gastroenterologist"),
+    "Hepatitis D": ("high", "Gastroenterologist"),
+    "Hepatitis E": ("moderate", "Gastroenterologist"),
+    "Alcoholic hepatitis": ("high", "Gastroenterologist"),
+    "Tuberculosis": ("high", "Pulmonologist"),
+    "Common Cold": ("low", "General Physician"),
+    "Pneumonia": ("high", "Pulmonologist"),
+    "Dimorphic hemmorhoids(piles)": ("moderate", "General Surgeon"),
+    "Heart attack": ("high", "Cardiologist"),
+    "Varicose veins": ("moderate", "General Surgeon"),
+    "Hypothyroidism": ("moderate", "Endocrinologist"),
+    "Hyperthyroidism": ("moderate", "Endocrinologist"),
+    "Hypoglycemia": ("high", "Endocrinologist"),
+    "Osteoarthristis": ("moderate", "Orthopedic"),
+    "Arthritis": ("moderate", "Orthopedic"),
+    "(vertigo) Paroymsal  Positional Vertigo": ("moderate", "Neurologist"),
+    "Acne": ("low", "Dermatologist"),
+    "Urinary tract infection": ("moderate", "General Physician"),
+    "Psoriasis": ("moderate", "Dermatologist"),
+    "Impetigo": ("moderate", "Dermatologist"),
+}
+
+# None = unlimited. Counts apply to the period since the plan was started.
+PLANS = {
+    "free": {
+        "label": "Free", "price": 0,
+        "predictions": 3, "appointments": 1, "delivery_fee": 40,
+        "features": ["3 AI predictions", "Nearby facility finder",
+                     "1 doctor appointment", "Medicine delivery (Rs 40 fee)"],
+    },
+    "plus": {
+        "label": "Plus", "price": 99,
+        "predictions": None, "appointments": 3, "delivery_fee": 40,
+        "features": ["Unlimited AI predictions", "Nearby facility finder",
+                     "3 doctor appointments", "Medicine delivery (Rs 40 fee)"],
+    },
+    "premium": {
+        "label": "Premium", "price": 249,
+        "predictions": None, "appointments": None, "delivery_fee": 0,
+        "features": ["Unlimited AI predictions", "Nearby facility finder",
+                     "Unlimited doctor appointments", "FREE medicine delivery"],
+    },
+}
