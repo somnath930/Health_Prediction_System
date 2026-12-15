@@ -1,0 +1,20 @@
+id,name,specialty,clinic,area,lat,lon,fee,days,start,end,slot_min
+1,Dr. R. Banerjee,General Physician,Sunrise Polyclinic,Agarpara,22.6840,88.3790,300,"Mon,Tue,Wed,Thu,Fri",10:00,13:00,20
+2,Dr. S. Mukherjee,General Physician,CityCare Hospital,Salt Lake,22.5867,88.4170,500,"Mon,Wed,Fri,Sat",16:00,19:00,20
+3,Dr. A. Das,General Physician,Lifeline Clinic,Barasat,22.7220,88.4800,250,"Tue,Thu,Sat",09:00,12:00,15
+4,Dr. P. Sen,Dermatologist,SkinCare Centre,Dum Dum,22.6230,88.4190,600,"Mon,Thu,Fri",11:00,14:00,20
+5,Dr. N. Roy,Dermatologist,Glow Clinic,Park Street,22.5535,88.3520,800,"Tue,Wed,Sat",15:00,18:00,30
+6,Dr. K. Ghosh,Gastroenterologist,DigestWell Hospital,Salt Lake,22.5867,88.4170,700,"Mon,Tue,Thu",17:00,20:00,20
+7,Dr. M. Chatterjee,Gastroenterologist,Sunrise Polyclinic,Agarpara,22.6840,88.3790,500,"Wed,Fri,Sat",10:00,13:00,20
+8,Dr. T. Bose,Pulmonologist,Breathe Easy Clinic,Baranagar,22.6410,88.3640,600,"Mon,Wed,Fri",10:00,13:00,20
+9,Dr. D. Sarkar,Pulmonologist,CityCare Hospital,Salt Lake,22.5867,88.4170,900,"Tue,Thu,Sat",16:00,19:00,30
+10,Dr. B. Majumdar,Cardiologist,HeartCare Institute,Park Street,22.5535,88.3520,1000,"Mon,Tue,Fri",10:00,14:00,30
+11,Dr. L. Dutta,Cardiologist,Lifeline Clinic,Barasat,22.7220,88.4800,600,"Wed,Thu,Sat",17:00,20:00,20
+12,Dr. S. Pal,Neurologist,NeuroPlus Clinic,Dum Dum,22.6230,88.4190,800,"Mon,Wed,Fri",11:00,14:00,30
+13,Dr. R. Mitra,Neurologist,CityCare Hospital,Salt Lake,22.5867,88.4170,1000,"Tue,Thu",15:00,18:00,30
+14,Dr. A. Chowdhury,Endocrinologist,Diabetes & Thyroid Centre,Jadavpur,22.4960,88.3710,700,"Mon,Thu,Sat",10:00,13:00,20
+15,Dr. J. Saha,Endocrinologist,Sunrise Polyclinic,Agarpara,22.6840,88.3790,500,"Tue,Fri",16:00,19:00,20
+16,Dr. U. Biswas,Orthopedic,BoneCare Clinic,Howrah,22.5958,88.2636,600,"Mon,Tue,Thu",10:00,13:00,20
+17,Dr. H. Kar,Orthopedic,CityCare Hospital,Salt Lake,22.5867,88.4170,900,"Wed,Fri,Sat",16:00,19:00,30
+18,Dr. V. Nandi,General Surgeon,Surgicare Hospital,Behala,22.4985,88.3110,700,"Mon,Wed,Sat",11:00,14:00,30
+19,Dr. C. Halder,General Surgeon,Lifeline Clinic,Barasat,22.7220,88.4800,500,"Tue,Thu,Fri",10:00,13:00,20
